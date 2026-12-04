@@ -1,3 +1,11 @@
+# React Counter
+
+Introductory React exercise demonstrating useState through increment, decrement and reset controls. The interface also explains state updates.
+
+Install dependencies with npm and consult package scripts for local startup. Future improvements include functional state updates and interaction tests.
+
+## Previous documentation
+
 # Contador React - Aplicação de Exemplo
 
 Esta é uma aplicação React simples que demonstra o uso do hook `useState` para gerenciar estado em componentes funcionais.
